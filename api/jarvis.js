@@ -21,7 +21,7 @@ const SCHEMA = {
 };
 // ---------------------------------------------------------------------
 
-const SB_URL = process.env.SUPABASE_URL;               // ex: https://ehcvdzdvlmzjgpcbiadt.supabase.co
+const SB_URL = process.env.SUPABASE_URL;               // ex: https://ksnqepnqtzutvezvfhcq.supabase.co
 const SB_KEY = process.env.SUPABASE_SERVICE_KEY;        // service_role (NUNCA no frontend)
 const ZAPI_INSTANCE = process.env.ZAPI_INSTANCE;
 const ZAPI_TOKEN = process.env.ZAPI_TOKEN;
